@@ -20,7 +20,7 @@ main{
 }
 
 .text-preset1{
-font-size: 24px;
+font-size: 1.7rem;
 line-height: 150%;
 letter-spacing: 0;
 font-weight: 800;
@@ -44,7 +44,6 @@ font-weight: 800;
     background-color:var(--White);
     padding: 1rem;
     border-radius: 1rem;
-    border: 1px solid var(--gray950);
     filter: drop-shadow(8px 8px);   
     display: flex;
     flex-direction: column;
@@ -55,6 +54,7 @@ font-weight: 800;
 .mainimg {
     border-radius: 1rem;
     width: 100%;
+    filter: drop-shadow(0px 4px #d2c7c7); 
 }
 
 .learning {
@@ -67,6 +67,7 @@ font-weight: 800;
     font-size: 1rem;
 }
 .publish-date {
+    margin-top: 0;
     margin-bottom: 1rem;
     color: var(--gray950);
 }
@@ -81,13 +82,18 @@ font-weight: 800;
     display: flex;
     align-items: center;
     gap: 1rem;
+    /* padding: 1rem 1rem; */
 }
 .nametag .greg-name {
     font-weight: bold;
-    font-size: 0.7rem;
+    font-size: 1rem;
+}
+.nametag img {
+    width: 2rem;
+    height: 2rem;
 }
 .learnerdesc {
-    margin-top: 24px;
+    margin-top: 4px;
 }
 
 
